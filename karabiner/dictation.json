@@ -1,0 +1,27 @@
+{
+  "title": "Dictation",
+  "rules": [
+    {
+      "description": "Hold Right Option to dictate (push-to-talk)",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "right_option",
+            "modifiers": { "optional": ["any"] }
+          },
+          "to": [
+            {
+              "shell_command": "/Users/acciuga_al_vapore/dictation/trigger.sh start"
+            }
+          ],
+          "to_after_key_up": [
+            {
+              "shell_command": "/Users/acciuga_al_vapore/dictation/trigger.sh stop"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
